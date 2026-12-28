@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Papa's Freezeria Deluxe",
+    "file": "Data/assets/Main.assets",
+    "loads": [
+      "Data/assets/Data.assets"
+    ],
+    "patches": [
+      {
+        "file": "Data/assets/Main.assets",
+        "offset": 29280134,
+        "hex": "0202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020247"
+      },
+      {
+        "file": "Data/assets/Main.assets",
+        "offset": 28195386,
+        "hex": "0781001f",
+        "comment": "flash.text.StageText -> Object (dead StageText branch; class missing in Ruffle)"
+      },
+      {
+        "file": "Data/assets/Main.assets",
+        "offset": 28218815,
+        "hex": "0781009f00",
+        "comment": "flash.text.StageTextInitOptions -> Object (dead StageText branch; class missing in Ruffle)"
+      }
+    ]
+  }
+]
